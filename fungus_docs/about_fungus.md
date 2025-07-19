@@ -57,7 +57,7 @@ The Fungus software is licensed under the [Open Source MIT License].
 
 The Fungus documentation is licensed under the [Creative Commons Attribution-NonCommercial License].
 
-[Snozbot]: http://snozbot.com
+[Snozbot]: https://snozbot.itch.io/
 [Chris Gregan]: http://twitter.com/gofungus
 [John O' Kane]: https://twitter.com/johnokane
 [Ronan Pearce]: https://twitter.com/ronanpearce
